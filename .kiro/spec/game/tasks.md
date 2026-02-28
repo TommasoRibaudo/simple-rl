@@ -3,8 +3,8 @@
 ## Phase 1: Project Setup & Foundation
 
 - [-] 1.1 Create GitHub repository and connect to Netlify
-  - [-] 1.1.1 Create new GitHub repository
-  - [~] 1.1.2 Connect repository to Netlify
+  - [x] 1.1.1 Create new GitHub repository
+  - [-] 1.1.2 Connect repository to Netlify
   - [~] 1.1.3 Configure Netlify build settings (build command: npm run build, publish directory: dist/)
   - [~] 1.1.4 Verify successful initial deployment
 
