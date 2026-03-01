@@ -1,0 +1,17 @@
+{
+  "name": "minimal-incremental-roguelike",
+  "version": "1.0.0",
+  "description": "A minimal incremental roguelike game built with vanilla HTML/CSS/JavaScript",
+  "main": "index.html",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": ["game", "roguelike", "incremental", "canvas", "javascript"],
+  "author": "Game Developer",
+  "license": "MIT",
+  "devDependencies": {
+    "vite": "^5.0.0"
+  }
+}
